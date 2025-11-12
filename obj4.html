@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      var getlocal = localStorage.getItem("huynew");
+      if (getlocal) {
+        var objnew = JSON.parse(getlocal);
+        console.log(objnew);
+        console.log(Object.keys(objnew).length);
+        if (Object.keys(objnew).length > 0) {
+          console.log("co");
+        }
+      }
+    </script>
+  </body>
+</html>

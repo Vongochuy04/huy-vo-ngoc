@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      var getlocal = localStorage.getItem("ngochuy");
+      if (getlocal) {
+        var objnext = JSON.parse(getlocal);
+        console.log(objnext);
+        console.log(Object.keys(objnext).length);
+        if (Object.keys(objnext).length > 0) {
+          console.log("co");
+        }
+      }
+      let myobj = {};
+      for (let i = 11; i < 21; i++) {
+        myobj[i] = i;
+        console.log(myobj);
+      }
+      let tongobj = {
+        ...myobj,
+        ...objnext,
+      };
+      console.log(tongobj);
+      s = 0;
+      Object.values(tongobj).map(function (value, index) {
+        s = s + value;
+        console.log(s);
+      });
+    </script>
+  </body>
+</html>

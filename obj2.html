@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      var getlocal = localStorage.getItem("huy");
+      if (getlocal) {
+        console.log(getlocal);
+        var obj = JSON.parse(getlocal);
+        console.log(obj);
+        console.log(Object.keys(obj).length);
+        if (Object.keys(obj).length > 0) {
+          console.log("co");
+        }
+      }
+      Object.values(obj).map(function (value, index) {
+        console.log(value);
+      });
+      Object.keys(obj).map(function (key, index) {
+        console.log(key);
+      });
+      let objnew = {
+        email: "huy vo ngoc",
+        phone: "0123456789",
+      };
+      obj["abc"] = objnew;
+      console.log(obj);
+      localStorage.setItem("huynew", JSON.stringify(obj));
+    </script>
+  </body>
+</html>
